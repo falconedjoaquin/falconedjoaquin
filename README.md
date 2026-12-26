@@ -16,7 +16,7 @@
 </p>
 
  
- ![](https://komarev.com/ghpvc/?username=falconedjoaquin=806F68&style=plastic&label=　　　　falcons　　　　)
+
 
 <div align="left">
 <img src="https://64.media.tumblr.com/c1163d06d4ad3f503a8c70426c4c0b09/46beddd626337fe1-be/s500x750/f12f2f653be9bfd05940f7e6db87439c3b6d38e6.jpg" width="15%" /> 
